@@ -3,6 +3,8 @@
 **DuoTrip** is an AI-powered travel and experience planner designed for **two users**. It collects travel preferences such as **budget, interests, food choices, travel style, dates, trip type, and continent**, then recommends mutually suitable destinations with **weather summary, famous places, itinerary suggestions, and cost-aware trip options**.
 
 ---
+Checkout - https://duotrip-ai-travel-planner.vercel.app/
+---
 
 ## Project Overview
 
