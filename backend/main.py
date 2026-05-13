@@ -10,7 +10,7 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",
         "http://127.0.0.1:5173",
-        "https://your-frontend-name.vercel.app"
+        "https://duotrip-ai-travel-planner.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
@@ -25,6 +25,7 @@ def home():
 def recommend_trip(data: DuoTripRequest):
     traveler1 = data.traveler1.model_dump()
     traveler2 = data.traveler2.model_dump()
+
     recommendations = recommend_destinations(traveler1, traveler2)
 
     return {
