@@ -2,6 +2,8 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import "./App.css";
 
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8000";
+
 const interestOptions = [
   "beaches",
   "food",
@@ -291,7 +293,7 @@ function App() {
     };
 
     try {
-      const response = await fetch("http://127.0.0.1:8000/recommend", {
+      const response = await fetch(`${API_BASE_URL}/recommend`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
